@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from 'react';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { Activity, ArrowDownLeft, ArrowUpRight, CalendarClock, Check, ChevronRight, CircleHelp, Clapperboard, Copy, ExternalLink, FileVideo, Globe2, Hash, LayoutDashboard, Link2, LogOut, Menu, MessageCircle, Plus, Radio, Search, Settings2, ShieldCheck, Users, X } from 'lucide-react';
+import { Activity, ArrowDownLeft, ArrowUpRight, CalendarClock, Check, ChevronRight, CircleHelp, Clapperboard, Copy, ExternalLink, FileVideo, Globe2, LayoutDashboard, Link2, LogOut, Menu, MessageCircle, Plus, Radio, Search, ShieldCheck, Users, X } from 'lucide-react';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
